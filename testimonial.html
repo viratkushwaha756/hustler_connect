@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="See how HustlersConnect transforms high-visibility creators with backend systems, brand leverage, and operational delegation.">
+    <title>Testimonials - HustlersConnect Creator Results</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts - DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: rgb(138, 43, 226);
+            --primary-gradient: linear-gradient(135deg, #8a2be2 0%, #00b4d8 50%, #00ff80 100%);
+            --white: rgb(255, 255, 255);
+            --white-80: rgba(255, 255, 255, 0.8);
+            --white-60: rgba(255, 255, 255, 0.6);
+            --bg-dark: linear-gradient(135deg, #0c0c1d 0%, #1a0b2e 50%, #0a2540 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', 'Inter', sans-serif;
+            background: var(--bg-dark);
+            color: var(--white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: linear-gradient(135deg, rgba(12, 12, 29, 0.95) 0%, rgba(26, 11, 46, 0.95) 100%);
+            backdrop-filter: blur(20px) saturate(180%);
+            padding: 1.2rem 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 1000;
+            position: relative;
+            border-bottom: 1px solid rgba(138, 43, 226, 0.1);
+        }
+
+        .navbar.scrolled {
+            background: linear-gradient(135deg, rgba(12, 12, 29, 0.98) 0%, rgba(26, 11, 46, 0.98) 100%);
+            box-shadow: 0 5px 30px rgba(138, 43, 226, 0.2);
+            padding: 0.8rem 0;
+        }
+
+        .navbar-brand {
+            font-size: 2rem;
+            font-weight: 800;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-link {
+            color: var(--white-80) !important;
+            font-weight: 600;
+            margin: 0 0.75rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            font-size: 1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--white) !important;
+            background: rgba(138, 43, 226, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40%;
+            height: 3px;
+            background: var(--primary-gradient);
+            border-radius: 2px;
+        }
+
+        .navbar-toggler {
+            border: 2px solid rgba(138, 43, 226, 0.3);
+            background: rgba(138, 43, 226, 0.1);
+        }
+
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28138, 43, 226, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+
+        /* Hero Section */
+        .testimonials-hero {
+            background: transparent;
+            padding-top: 140px;
+            padding-bottom: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonials-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(138, 43, 226, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+        }
+
+        .tag-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.2) 0%, rgba(0, 180, 216, 0.15) 100%);
+            border: 2px solid rgba(138, 43, 226, 0.3);
+            border-radius: 50px;
+            font-size: 0.95rem;
+            backdrop-filter: blur(10px);
+            margin-bottom: 2rem;
+        }
+
+        .badge-text {
+            background: var(--primary-gradient);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        .badge-label {
+            color: var(--white-80);
+            font-weight: 600;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+        }
+
+        .gradient-text {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: inline-block;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            color: var(--white-80);
+            line-height: 1.8;
+            max-width: 800px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Flagship Testimonial */
+        .flagship-section {
+            padding: 5rem 0;
+            position: relative;
+            background: transparent;
+        }
+
+        .flagship-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(138, 43, 226, 0.05) 100%);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 20px;
+            padding: 4rem 3rem;
+            margin-bottom: 4rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .flagship-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(138, 43, 226, 0.4);
+            box-shadow: 0 20px 50px rgba(138, 43, 226, 0.2);
+        }
+
+        .client-name {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        .client-tag {
+            display: inline-block;
+            background: var(--primary-gradient);
+            color: var(--white);
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 3rem;
+        }
+
+        .platform-section {
+            margin-bottom: 3rem;
+        }
+
+        .section-subtitle {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .platform-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-item {
+            background: rgba(138, 43, 226, 0.1);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 15px;
+            padding: 1.5rem;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--white-80);
+            font-size: 0.95rem;
+        }
+
+        .handles-list {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 2rem;
+        }
+
+        .handles-list li {
+            color: var(--white-80);
+            line-height: 1.8;
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .handles-list li:before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        /* What We Handle */
+        .handles-section {
+            padding: 4rem 0;
+            background: rgba(12, 12, 29, 0.5);
+        }
+
+        .handle-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(0, 180, 216, 0.03) 100%);
+            border: 1px solid rgba(0, 180, 216, 0.15);
+            border-radius: 15px;
+            padding: 2rem;
+            height: 100%;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .handle-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(138, 43, 226, 0.4);
+            box-shadow: 0 10px 30px rgba(138, 43, 226, 0.2);
+        }
+
+        .handle-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.1) 0%, rgba(0, 180, 216, 0.1) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .handle-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        .handle-text {
+            color: var(--white-80);
+            line-height: 1.7;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        /* Impact Section */
+        .impact-section {
+            padding: 5rem 0;
+            background: transparent;
+        }
+
+        .impact-card {
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.1) 0%, rgba(0, 180, 216, 0.1) 100%);
+            border: 1px solid rgba(138, 43, 226, 0.3);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .impact-item {
+            background: rgba(12, 12, 29, 0.7);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 15px;
+            padding: 1.5rem;
+        }
+
+        .impact-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        /* Role Badges */
+        .roles-section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .role-badges {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .role-badge {
+            background: var(--primary-gradient);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Experience Section */
+        .experience-section {
+            padding: 5rem 0;
+            background: rgba(12, 12, 29, 0.7);
+        }
+
+        .outcomes-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .outcomes-list li {
+            color: var(--white-80);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+            position: relative;
+            font-size: 1.1rem;
+        }
+
+        .outcomes-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Discretion Section */
+        .discretion-section {
+            padding: 5rem 0;
+            background: transparent;
+        }
+
+        .discretion-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 0, 128, 0.03) 100%);
+            border: 1px solid rgba(255, 0, 128, 0.2);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+        }
+
+        .discretion-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, rgba(255, 0, 128, 0.1) 0%, rgba(138, 43, 226, 0.1) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            color: var(--primary-color);
+            font-size: 2rem;
+        }
+
+        /* For Whom Section */
+        .audience-section {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.1) 0%, rgba(0, 180, 216, 0.1) 100%);
+            border-radius: 30px;
+            margin: 4rem auto;
+            max-width: 95%;
+        }
+
+        .audience-card {
+            background: rgba(12, 12, 29, 0.8);
+            border: 1px solid rgba(138, 43, 226, 0.3);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .audience-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+        }
+
+        .not-for-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .not-for-list li {
+            color: var(--white-80);
+            line-height: 1.8;
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .not-for-list li:before {
+            content: '✗';
+            position: absolute;
+            left: 0;
+            color: #ff4757;
+            font-weight: bold;
+        }
+
+        .is-for-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .is-for-list li {
+            color: var(--white-80);
+            line-height: 1.8;
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .is-for-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #00ff80;
+            font-weight: bold;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .cta-description {
+            font-size: 1.2rem;
+            color: var(--white-80);
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: var(--primary-gradient);
+            border: none;
+            color: var(--white);
+            padding: 1rem 2.5rem !important;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            min-width: 180px;
+            max-width: 200px;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(138, 43, 226, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(138, 43, 226, 0.4);
+            color: var(--white-80);
+            padding: 1rem 2.5rem !important;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 180px;
+            max-width: 200px;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-outline:hover {
+            background: rgba(138, 43, 226, 0.15);
+            border-color: var(--primary-color);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(5, 5, 15, 0.95);
+            border-top: 2px solid rgba(138, 43, 226, 0.2);
+            padding: 4rem 0 2rem;
+            position: relative;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--primary-gradient);
+        }
+
+        .footer-brand {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-description {
+            color: var(--white-80);
+            line-height: 1.6;
+            max-width: 350px;
+            font-size: 0.95rem;
+        }
+
+        .footer-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--white-80);
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+            padding-left: 5px;
+        }
+
+        .footer-copyright {
+            color: var(--white-60);
+            font-size: 0.9rem;
+            margin-top: 3rem;
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.2);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1199px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .client-name {
+                font-size: 2.2rem;
+            }
+            
+            .section-subtitle {
+                font-size: 1.3rem;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-description {
+                font-size: 1.1rem;
+            }
+            
+            .flagship-card {
+                padding: 3rem 2rem;
+            }
+            
+            .client-name {
+                font-size: 2rem;
+            }
+            
+            .btn-primary,
+            .btn-outline {
+                padding: 0.9rem 2rem !important;
+                min-width: 160px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .testimonials-hero {
+                padding-top: 120px;
+                text-align: center;
+            }
+            
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .client-name {
+                font-size: 1.8rem;
+            }
+            
+            .platform-stats {
+                flex-direction: column;
+            }
+            
+            .stat-item {
+                min-width: 100%;
+            }
+            
+            .role-badges {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .role-badge {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .cta-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .hero-title {
+                font-size: 1.9rem;
+            }
+            
+            .client-name {
+                font-size: 1.6rem;
+            }
+            
+            .flagship-card {
+                padding: 2.5rem 1.5rem;
+            }
+            
+            .impact-card,
+            .discretion-card,
+            .audience-card {
+                padding: 2rem;
+            }
+            
+            .section-subtitle {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(12, 12, 29, 0.8);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-gradient);
+            border-radius: 4px;
+        }
+    </style>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">HustlersConnect</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="service.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="testimonial.html">Testimonial</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-3" href="contact.html" style="padding: 1rem 2.5rem !important; min-width: 180px; max-width: 200px;">Get In Touch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="testimonials-hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center">
+                    <div class="tag-badge">
+                        <span class="badge-text">RESULTS</span>
+                        <span class="badge-label">Creator Backend in Action</span>
+                    </div>
+                    <h1 class="hero-title">
+                        This Is <span class="gradient-text">Backend Leverage</span> in Action
+                    </h1>
+                    <p class="hero-description">
+                        See how HustlersConnect transforms high-visibility creators with structured systems, brand leverage, and operational delegation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flagship Testimonial -->
+    <section class="flagship-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="flagship-card">
+                        <div class="client-tag">Flagship Creator Partnership</div>
+                        <h2 class="client-name">Chirag Sharma</h2>
+                        
+                        <!-- Platform Reach -->
+                        <div class="platform-section">
+                            <h3 class="section-subtitle">
+                                <i class="fas fa-chart-line"></i> Platform Reach
+                            </h3>
+                            <div class="platform-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">1.32k</div>
+                                    <div class="stat-label">Youtube subscribers</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">High</div>
+                                    <div class="stat-label">Engagement Across Platforms</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">Celebrity and Makeup Artist</div>
+                                    <div class="stat-label">Level Visibility</div>
+                                </div>
+                            </div>
+                        </div>
+
+                         <!-- Platform Reach -->
+                        <div class="platform-section">
+                            <h3 class="section-subtitle">
+                                <i class="fas fa-chart-line"></i> Platform Reach
+                            </h3>
+                            <div class="platform-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">1.3M+</div>
+                                    <div class="stat-label">Instagram Followers</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">1.3M</div>
+                                    <div class="stat-label">Tiktok followers</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">678K</div>
+                                    <div class="stat-label">Facebook follower</div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- Flagship Testimonial -->
+    <section class="flagship-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="flagship-card">
+                        <div class="client-tag">Flagship Creator Partnership</div>
+                         <h2 class="client-name">Davneet Vij</h2>
+
+                        
+                        <!-- Platform Reach -->
+                        <div class="platform-section">
+                            <h3 class="section-subtitle">
+                                <i class="fas fa-chart-line"></i> Platform Reach
+                            </h3>
+                            <div class="platform-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">81.6K</div>
+                                    <div class="stat-label">Youtube follower</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">High</div>
+                                    <div class="stat-label">Engagement Across Platforms</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">Makeup Artist</div>
+                                    <div class="stat-label">Level Visibility</div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                          <!-- Platform Reach -->
+                        <div class="platform-section">
+                            <h3 class="section-subtitle">
+                                <i class="fas fa-chart-line"></i> Platform Reach
+                            </h3>
+                            <div class="platform-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">133K</div>
+                                    <div class="stat-label">Instagram Followers</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">1.3M</div>
+                                    <div class="stat-label">Tiktok followers</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">675K+</div>
+                                    <div class="stat-label">Facebook follower</div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- What We Handle -->
+    <section class="handles-section">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-lg-10 mx-auto">
+                    <h2 class="section-subtitle">
+                        <i class="fas fa-cogs"></i> What HustlersConnect Handles
+                    </h2>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="handle-card">
+                        <div class="handle-icon">
+                            <i class="fas fa-chess-board"></i>
+                        </div>
+                        <h3 class="handle-title">Brand Positioning</h3>
+                        <p class="handle-text">Long-term strategy and premium positioning that attracts higher-value opportunities.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="handle-card">
+                        <div class="handle-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="handle-title">Brand Deal Strategy</h3>
+                        <p class="handle-text">Pricing strategy, negotiation, collaboration filtering, and deliverable structuring.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="handle-card">
+                        <div class="handle-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <h3 class="handle-title">Monetization Planning</h3>
+                        <p class="handle-text">Building income streams beyond sponsorships through courses, events, and products.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="handle-card">
+                        <div class="handle-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3 class="handle-title">Backend Operations</h3>
+                        <p class="handle-text">Complete coordination, scheduling, communication management, and workflow structuring.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="handle-card">
+                        <div class="handle-icon">
+                            <i class="fas fa-filter"></i>
+                        </div>
+                        <h3 class="handle-title">Collaboration Filtering</h3>
+                        <p class="handle-text">Saying no to misaligned opportunities and yes to premium brand partnerships.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="handle-card">
+                        <div class="handle-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="handle-title">Brand Protection</h3>
+                        <p class="handle-text">Maintaining consistent, professional brand representation across all touchpoints.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="impact-card">
+                        <h2 class="section-subtitle">
+                            <i class="fas fa-bullseye"></i> Impact Delivered
+                        </h2>
+                        
+                        <div class="impact-grid">
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-arrow-up"></i>
+                                </div>
+                                <h4 style="color: var(--white); margin-bottom: 0.5rem;">Higher-Value Collaborations</h4>
+                                <p style="color: var(--white-80); font-size: 0.9rem; margin: 0;">Brand deals increase in value, not just volume</p>
+                            </div>
+                            
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-weight-hanging"></i>
+                                </div>
+                                <h4 style="color: var(--white); margin-bottom: 0.5rem;">Reduced Operational Load</h4>
+                                <p style="color: var(--white-80); font-size: 0.9rem; margin: 0;">60-80% reduction in creator workload</p>
+                            </div>
+                            
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-sitemap"></i>
+                                </div>
+                                <h4 style="color: var(--white); margin-bottom: 0.5rem;">Clear Structure</h4>
+                                <p style="color: var(--white-80); font-size: 0.9rem; margin: 0;">Organized content, deals, and launches</p>
+                            </div>
+                            
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <h4 style="color: var(--white); margin-bottom: 0.5rem;">Professional Representation</h4>
+                                <p style="color: var(--white-80); font-size: 0.9rem; margin: 0;">Consistent, premium brand presence</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roles Section -->
+    <section class="roles-section">
+        <div class="container">
+            <h2 class="section-subtitle" style="text-align: center; margin-bottom: 1rem;">
+                HustlersConnect operates as:
+            </h2>
+            <div class="role-badges">
+                <div class="role-badge">Manager</div>
+                <div class="role-badge">Strategist</div>
+                <div class="role-badge">Negotiator</div>
+                <div class="role-badge">Backend Operator</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="impact-card">
+                        <h2 class="section-subtitle">
+                            <i class="fas fa-user-check"></i> What Our Creators Experience
+                        </h2>
+                        <p style="color: var(--white-80); font-size: 1.1rem; margin-bottom: 2rem;">
+                            While specific financial and contractual details remain private, the outcomes are consistent:
+                        </p>
+                        
+                        <ul class="outcomes-list">
+                            <li>Brand deals increase in value, not volume</li>
+                            <li>Negotiations are handled without emotional pressure</li>
+                            <li>Content aligns with long-term positioning and authority</li>
+                            <li>Income becomes more predictable and diversified</li>
+                            <li>Creators regain time and focus for creative work</li>
+                            <li>Operational chaos is replaced by clear systems</li>
+                        </ul>
+                        
+                        <p style="color: var(--primary-color); font-size: 1.2rem; font-weight: 600; margin-top: 2rem; text-align: center;">
+                            This is backend leverage in action.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discretion Section -->
+    <section class="discretion-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="discretion-card">
+                        <div class="discretion-icon">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <h2 class="section-subtitle" style="text-align: center; margin-bottom: 1.5rem;">
+                            Discretion Is Part of the Brand
+                        </h2>
+                        <p style="color: var(--white-80); font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                            We work with high-visibility creators and premium brands. Not every result is public. Not every partnership is displayed.
+                        </p>
+                        <p style="color: var(--primary-color); font-size: 1.1rem; font-weight: 600; font-style: italic;">
+                            That discretion is intentional and protected.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Whom Section -->
+    <section class="audience-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <h2 class="section-subtitle" style="text-align: center; margin-bottom: 3rem;">
+                        Who This Proof Is For
+                    </h2>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="audience-card">
+                                <h3 class="audience-title" style="color: #ff4757;">
+                                    <i class="fas fa-times-circle"></i> Not For You If You Want
+                                </h3>
+                                <ul class="not-for-list">
+                                    <li>Vanity screenshots and follower counts</li>
+                                    <li>Fake or purchased testimonials</li>
+                                    <li>Public revenue claims and bragging</li>
+                                    <li>Quick viral fame without substance</li>
+                                    <li>Micromanagement and control</li>
+                                </ul>
+                                <p style="color: var(--white-80); font-style: italic; margin-top: 1.5rem; margin-bottom: 0;">
+                                    This is not the agency for you.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4">
+                            <div class="audience-card">
+                                <h3 class="audience-title" style="color: #00ff80;">
+                                    <i class="fas fa-check-circle"></i> Is For You If You Want
+                                </h3>
+                                <ul class="is-for-list">
+                                    <li>Real business structure and systems</li>
+                                    <li>Control over your brand and pricing</li>
+                                    <li>Pricing power and negotiation leverage</li>
+                                    <li>Long-term scale and sustainability</li>
+                                    <li>Peace of mind and reduced workload</li>
+                                </ul>
+                                <p style="color: #00ff80; font-weight: 600; font-style: italic; margin-top: 1.5rem; margin-bottom: 0;">
+                                    You're in the right place.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="cta-title">Ready for Backend Leverage?</h2>
+                    <p class="cta-description">
+                        If you're a creator with significant visibility ready to trade chaos for structure, let's discuss how we can become your operational backend.
+                    </p>
+                    <div class="d-flex flex-column flex-md-row justify-content-center gap-3">
+                        <a href="contact.html" class="btn btn-primary">Apply for Partnership</a>
+                        <a href="service.html" class="btn btn-outline">View Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="footer-brand">Hustler</h3>
+                    <p class="footer-description">
+                        Premium Creator Backend Agency delivering leverage, structure, and control for high-visibility creators.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-lg-0">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-lg-0">
+                    <h4 class="footer-title">Results</h4>
+                    <ul class="footer-links">
+                        <li><a href="testimonial.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h4 class="footer-title">For Serious Creators Only</h4>
+                    <p class="footer-description" style="margin-bottom: 1.5rem;">
+                        Application-based partnerships for creators with 300K+ followers. No public testimonials, just real results.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary" style="padding: 0.8rem 2rem !important;">Begin Application</a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright">&copy; 2025 HustlersConnect. All rights reserved. Creator Backend Agency.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('mainNav');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Simple fade-in for cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe cards for fade-in
+        document.querySelectorAll('.flagship-card, .handle-card, .impact-card, .discretion-card, .audience-card').forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = `opacity 0.5s ease ${index * 0.1}s, transform 0.5s ease ${index * 0.1}s`;
+            observer.observe(el);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') === '#') return;
+                
+                const targetId = this.getAttribute('href');
+                if (targetId.startsWith('#')) {
+                    e.preventDefault();
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

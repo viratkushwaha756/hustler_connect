@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about HustlersConnect - the premium creator backend agency built for high-visibility creators who need structure, leverage, and scalable systems.">
+    <title>About HustlersConnect - Creator Backend Agency</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts - DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: rgb(138, 43, 226);
+            --primary-gradient: linear-gradient(135deg, #8a2be2 0%, #00b4d8 50%, #00ff80 100%);
+            --white: rgb(255, 255, 255);
+            --white-80: rgba(255, 255, 255, 0.8);
+            --white-60: rgba(255, 255, 255, 0.6);
+            --bg-dark: linear-gradient(135deg, #0c0c1d 0%, #1a0b2e 50%, #0a2540 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', 'Inter', sans-serif;
+            background: var(--bg-dark);
+            color: var(--white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: linear-gradient(135deg, rgba(12, 12, 29, 0.95) 0%, rgba(26, 11, 46, 0.95) 100%);
+            backdrop-filter: blur(20px) saturate(180%);
+            padding: 1.2rem 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 1000;
+            position: relative;
+            border-bottom: 1px solid rgba(138, 43, 226, 0.1);
+        }
+
+        .navbar.scrolled {
+            background: linear-gradient(135deg, rgba(12, 12, 29, 0.98) 0%, rgba(26, 11, 46, 0.98) 100%);
+            box-shadow: 0 5px 30px rgba(138, 43, 226, 0.2);
+            padding: 0.8rem 0;
+        }
+
+        .navbar-brand {
+            font-size: 2rem;
+            font-weight: 800;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-link {
+            color: var(--white-80) !important;
+            font-weight: 600;
+            margin: 0 0.75rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            font-size: 1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--white) !important;
+            background: rgba(138, 43, 226, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40%;
+            height: 3px;
+            background: var(--primary-gradient);
+            border-radius: 2px;
+        }
+
+        .navbar-toggler {
+            border: 2px solid rgba(138, 43, 226, 0.3);
+            background: rgba(138, 43, 226, 0.1);
+        }
+
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28138, 43, 226, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+
+        /* Hero Section */
+        .about-hero {
+            background: transparent;
+            padding-top: 140px;
+            padding-bottom: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(138, 43, 226, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+        }
+
+        .tag-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.2) 0%, rgba(0, 180, 216, 0.15) 100%);
+            border: 2px solid rgba(138, 43, 226, 0.3);
+            border-radius: 50px;
+            font-size: 0.95rem;
+            backdrop-filter: blur(10px);
+            margin-bottom: 2rem;
+        }
+
+        .badge-text {
+            background: var(--primary-gradient);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        .badge-label {
+            color: var(--white-80);
+            font-weight: 600;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+        }
+
+        .gradient-text {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: inline-block;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            color: var(--white-80);
+            line-height: 1.8;
+            max-width: 800px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 5rem 0;
+            position: relative;
+            background: transparent;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 3rem;
+            line-height: 1.1;
+        }
+
+        .about-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(138, 43, 226, 0.05) 100%);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .about-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(138, 43, 226, 0.4);
+            box-shadow: 0 15px 40px rgba(138, 43, 226, 0.2);
+        }
+
+        .about-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.1) 0%, rgba(0, 180, 216, 0.1) 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+        }
+
+        .about-subtitle {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+        }
+
+        .about-text {
+            color: var(--white-80);
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Philosophy Section */
+        .philosophy-section {
+            padding: 5rem 0;
+            background: rgba(12, 12, 29, 0.5);
+        }
+
+        .philosophy-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(0, 180, 216, 0.03) 100%);
+            border: 1px solid rgba(0, 180, 216, 0.15);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .philosophy-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(138, 43, 226, 0.4);
+            box-shadow: 0 10px 30px rgba(138, 43, 226, 0.2);
+        }
+
+        .philosophy-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.1) 0%, rgba(0, 180, 216, 0.1) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .philosophy-statement {
+            color: var(--white-80);
+            line-height: 1.7;
+            font-size: 1rem;
+            font-style: italic;
+            margin: 0;
+        }
+
+        /* How We Work Section */
+        .how-we-work-section {
+            padding: 5rem 0;
+            background: transparent;
+        }
+
+        .work-principle {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .principle-number {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-gradient);
+            color: var(--white);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .principle-content {
+            flex: 1;
+        }
+
+        .principle-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--white);
+        }
+
+        /* Proof Section */
+        .proof-section {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.1) 0%, rgba(0, 180, 216, 0.1) 100%);
+            border-radius: 30px;
+            margin: 4rem auto;
+            max-width: 95%;
+        }
+
+        .proof-card {
+            background: rgba(12, 12, 29, 0.7);
+            border: 1px solid rgba(138, 43, 226, 0.3);
+            border-radius: 20px;
+            padding: 3rem;
+        }
+
+        .proof-badge {
+            display: inline-block;
+            background: var(--primary-gradient);
+            color: var(--white);
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Vision Section */
+        .vision-section {
+            padding: 5rem 0;
+        }
+
+        .vision-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .vision-list li {
+            color: var(--white-80);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .vision-list li:before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.15) 0%, rgba(0, 180, 216, 0.1) 100%);
+            border-radius: 30px;
+            margin: 4rem auto;
+            max-width: 95%;
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            text-align: center;
+        }
+
+        .cta-description {
+            font-size: 1.2rem;
+            color: var(--white-80);
+            line-height: 1.8;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: var(--primary-gradient);
+            border: none;
+            color: var(--white);
+            padding: 1rem 2.5rem !important;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            min-width: 180px;
+            max-width: 200px;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(138, 43, 226, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(138, 43, 226, 0.4);
+            color: var(--white-80);
+            padding: 1rem 2.5rem !important;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 180px;
+            max-width: 200px;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-outline:hover {
+            background: rgba(138, 43, 226, 0.15);
+            border-color: var(--primary-color);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(5, 5, 15, 0.95);
+            border-top: 2px solid rgba(138, 43, 226, 0.2);
+            padding: 4rem 0 2rem;
+            position: relative;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--primary-gradient);
+        }
+
+        .footer-brand {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-description {
+            color: var(--white-80);
+            line-height: 1.6;
+            max-width: 350px;
+            font-size: 0.95rem;
+        }
+
+        .footer-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--white-80);
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+            padding-left: 5px;
+        }
+
+        .footer-copyright {
+            color: var(--white-60);
+            font-size: 0.9rem;
+            margin-top: 3rem;
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.2);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1199px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                font-size: 2.4rem;
+            }
+            
+            .about-subtitle {
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-description {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .about-card {
+                padding: 2.5rem;
+            }
+            
+            .btn-primary,
+            .btn-outline {
+                padding: 0.9rem 2rem !important;
+                min-width: 160px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .about-hero {
+                padding-top: 120px;
+                text-align: center;
+            }
+            
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .cta-title {
+                font-size: 2rem;
+            }
+            
+            .work-principle {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .principle-number {
+                margin: 0 auto 1rem;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .hero-title {
+                font-size: 1.9rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .hero-description,
+            .about-text {
+                font-size: 1rem;
+            }
+            
+            .about-card {
+                padding: 2rem;
+            }
+            
+            .proof-card {
+                padding: 2rem;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(12, 12, 29, 0.8);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-gradient);
+            border-radius: 4px;
+        }
+    </style>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">HustlersConnect</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="service.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="testimonial.html">Testimonial</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-3" href="contact.html" style="padding: 1rem 2.5rem !important; min-width: 180px; max-width: 200px;">Get In Touch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center">
+                    <div class="tag-badge">
+                        <span class="badge-text">ABOUT US</span>
+                        <span class="badge-label">Premium Creator Backend Agency</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Built for creators who are <span class="gradient-text">visible — but overloaded</span>
+                    </h1>
+                    <p class="hero-description">
+                        HustlersConnect was created to solve a problem most successful creators don't talk about publicly: fame without structure.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h2 class="about-subtitle">Why We Exist</h2>
+                        <p class="about-text">
+                            Many creators reach massive visibility but operate in chaos — inconsistent income, underpriced deals, scattered content, and no backend systems. HustlersConnect exists to fix that.
+                        </p>
+                        <p class="about-text">
+                            <strong>Attention alone does not create leverage. Systems do.</strong> HustlersConnect takes creators who are already successful and builds the structure required to turn visibility into control, ownership, and scalable income.
+                        </p>
+                        <p class="about-text" style="font-style: italic; color: var(--primary-color);">
+                            We don't help people "get famous." We help famous creators stay powerful without burning out.
+                        </p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h2 class="about-subtitle">What Makes Us Different</h2>
+                        <p class="about-text">
+                            HustlersConnect is not a traditional agency. We don't chase virality, sell reels, execute isolated tasks, or work with beginners.
+                        </p>
+                        <p class="about-text">
+                            We operate like a manager and backend operator, not a service provider. Our role is to:
+                        </p>
+                        <div class="row mt-4">
+                            <div class="col-md-6 mb-3">
+                                <div class="philosophy-card">
+                                    <div class="philosophy-icon">
+                                        <i class="fas fa-bullseye"></i>
+                                    </div>
+                                    <p class="philosophy-statement">Centralize decision-making</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="philosophy-card">
+                                    <div class="philosophy-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <p class="philosophy-statement">Protect brand value</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="philosophy-card">
+                                    <div class="philosophy-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <p class="philosophy-statement">Increase pricing power</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="philosophy-card">
+                                    <div class="philosophy-icon">
+                                        <i class="fas fa-cogs"></i>
+                                    </div>
+                                    <p class="philosophy-statement">Reduce creator workload</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="about-text mt-4">
+                            We build long-term business assets that outlast trends and platform changes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy-section">
+        <div class="container">
+            <h2 class="section-title text-center">Our Philosophy</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <p class="philosophy-statement">Attention is leverage</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <p class="philosophy-statement">Fame without systems is fragile</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <p class="philosophy-statement">Hustle without structure leads to burnout</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <p class="philosophy-statement">Creators should own their audience</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <p class="philosophy-statement">Premium positioning attracts premium outcomes</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="philosophy-card">
+                        <div class="philosophy-icon">
+                            <i class="fas fa-expand-alt"></i>
+                        </div>
+                        <p class="philosophy-statement">Everything we build is designed for control and scale</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Work Section -->
+    <section class="how-we-work-section">
+        <div class="container">
+            <h2 class="section-title text-center">How We Work</h2>
+            <p class="about-text text-center mb-5" style="max-width: 800px; margin: 0 auto;">
+                We work with a limited number of creators at a time. Our partnerships are built on trust, results, and long-term commitment.
+            </p>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="work-principle">
+                        <div class="principle-number">1</div>
+                        <div class="principle-content">
+                            <h3 class="principle-title">Application-Based</h3>
+                            <p class="about-text">We don't accept everyone. Only creators who already have visibility and are ready for structure. No open applications, only strategic partnerships.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="work-principle">
+                        <div class="principle-number">2</div>
+                        <div class="principle-content">
+                            <h3 class="principle-title">Long-Term Focus</h3>
+                            <p class="about-text">Minimum 6-month partnerships only. Real transformation requires time and consistent execution. We're not looking for quick projects.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="work-principle">
+                        <div class="principle-number">3</div>
+                        <div class="principle-content">
+                            <h3 class="principle-title">High-Trust Relationships</h3>
+                            <p class="about-text">We operate with complete transparency and require mutual trust. You give us strategic control, we give you peace of mind.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="work-principle">
+                        <div class="principle-number">4</div>
+                        <div class="principle-content">
+                            <h3 class="principle-title">Results-Driven</h3>
+                            <p class="about-text">We measure success by business outcomes: increased income, reduced workload, better brand deals, and sustainable growth.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="work-principle">
+                        <div class="principle-number">5</div>
+                        <div class="principle-content">
+                            <h3 class="principle-title">Full Responsibility</h3>
+                            <p class="about-text">We take responsibility — not just instructions. We're accountable for outcomes, not just task completion.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proof Section -->
+    <section class="proof-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="proof-card">
+                        <div class="proof-badge">PROOF IN PRACTICE</div>
+                        <h2 class="about-subtitle">Active Execution, Not Theory</h2>
+                        <p class="about-text">
+                            HustlersConnect operates at scale with high-visibility creators, including Chirag Sharma (1.3M+ Instagram followers) — managing strategy, brand positioning, negotiations, and backend systems.
+                        </p>
+                        <p class="about-text">
+                            This isn't hypothetical. It's active, ongoing execution with real creators achieving real results:
+                        </p>
+                        <ul class="vision-list mt-3">
+                            <li>Consistent premium brand collaborations</li>
+                            <li>Structured content that compounds authority</li>
+                            <li>Multiple revenue streams beyond sponsorships</li>
+                            <li>60-80% reduction in operational workload</li>
+                            <li>Long-term brand equity building</li>
+                        </ul>
+                        <p class="about-text mt-4" style="font-style: italic; color: var(--primary-color);">
+                            This is not theory. It is active, ongoing execution.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-binoculars"></i>
+                        </div>
+                        <h2 class="about-subtitle">The Vision</h2>
+                        <p class="about-text">
+                            HustlersConnect is building more than an agency. Our goal is to become the definitive backend partner for top personal brands in the creator economy.
+                        </p>
+                        <p class="about-text">
+                            Our vision extends beyond service delivery to:
+                        </p>
+                        <ul class="vision-list mt-3">
+                            <li>A premium creator management firm with exclusive partnerships</li>
+                            <li>The backend operating system for top-tier personal brands</li>
+                            <li>A monetization and deal-flow gatekeeper for brands seeking premium creators</li>
+                            <li>A standard-setter for creator business infrastructure</li>
+                        </ul>
+                        <p class="about-text mt-4">
+                            <strong>This only works when we think like operators — not vendors.</strong> We're building businesses, not just managing social media accounts.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Note -->
+    <section class="philosophy-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="about-icon" style="margin: 0 auto 2rem;">
+                        <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <h2 class="about-subtitle">Final Note</h2>
+                    <p class="about-text" style="font-size: 1.2rem;">
+                        HustlersConnect is not for everyone. And it's not meant to be.
+                    </p>
+                    <p class="about-text">
+                        It's built for creators who already have attention and are ready for structure, leverage, and long-term scale. If you're tired of being overworked and underpaid despite your visibility, we might be the backend partner you need.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="cta-title">Apply to Work With HustlersConnect</h2>
+                    <p class="cta-description">
+                        If you're a creator with significant visibility (300K+ followers) who's ready to build a real business instead of just creating content, let's talk about partnership.
+                    </p>
+                    <div class="d-flex flex-column flex-md-row justify-content-center gap-3">
+                        <a href="contact.html" class="btn btn-primary">Apply for Partnership</a>
+                        <a href="faq.html" class="btn btn-outline">Read Our FAQs First</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="footer-brand">Hustler</h3>
+                    <p class="footer-description">
+                        Premium Creator Backend Agency for high-performing creators who need structure, leverage, and scalable systems.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-lg-0">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-lg-0">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="testimonial.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h4 class="footer-title">Exclusive Partnerships</h4>
+                    <p class="footer-description" style="margin-bottom: 1.5rem;">
+                        Application-based, long-term partnerships only. For creators with 300K+ followers ready to build real businesses.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary" style="padding: 0.8rem 2rem !important;">Begin Application</a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright">&copy; 2025 HustlersConnect. All rights reserved. Creator Backend Agency.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('mainNav');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Simple fade-in for cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe cards for fade-in
+        document.querySelectorAll('.about-card, .philosophy-card, .proof-card, .work-principle').forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = `opacity 0.5s ease ${index * 0.1}s, transform 0.5s ease ${index * 0.1}s`;
+            observer.observe(el);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') === '#') return;
+                
+                const targetId = this.getAttribute('href');
+                if (targetId.startsWith('#')) {
+                    e.preventDefault();
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
